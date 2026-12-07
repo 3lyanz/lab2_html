@@ -1,0 +1,48 @@
+body{
+    font-family: Arial, sans-serif;
+}
+
+header{
+    background-color: greenyellow;
+    padding: 20px;
+}
+
+header h1{
+    color: white;
+    font-size: 40px;
+    margin: 0;
+}
+
+hr{
+    border: none;
+    border-top: 1px dotted green;
+}
+
+table{
+    width: 100%;
+}
+
+td{
+    padding: 10px;
+}
+
+label{
+    color: gray;
+    font-size: 14px;
+}
+
+input{
+    width: 90%;
+    border: 1px solid lightgray;
+    padding: 5px;
+}
+
+input[type="submit"]{
+    width: auto;
+    padding: 5px 20px;
+}
+
+footer{
+    background-color: greenyellow;
+    padding: 30px;
+}
